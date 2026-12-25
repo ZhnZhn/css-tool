@@ -33,7 +33,7 @@
     "preact": "^11.3.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.20",
+    "@babel/core": "^7.29.21",
     "@babel/eslint-parser": "^7.29.20",
     "@babel/eslint-plugin": "^7.29.17",
     "@babel/plugin-transform-react-jsx": "^7.29.17",
@@ -41,7 +41,7 @@
     "@babel/preset-env": "^7.29.20",
     "@babel/preset-react": "^7.29.17",
     "@babel/preset-typescript": "^7.29.17",
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@rspack/cli": "^2.3.7",
     "@rspack/core": "^2.3.7",
     "@rspack/dev-server": "^2.2.3",
@@ -61,7 +61,7 @@
     "sass": "^1.109.0",
     "terser-webpack-plugin": "^5.6.1",
     "ts-loader": "^9.6.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "webpack": "^5.113.0",
     "webpack-cli": "^7.3.3"
   },
